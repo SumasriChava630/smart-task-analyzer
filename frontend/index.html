@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Smart Task Analyzer</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h1 class="title">Smart Task Analyzer</h1>
+
+    <div class="container">
+
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+
+            <!-- ADD TASK -->
+            <div class="card">
+                <h2>Add Task</h2>
+
+                <input id="title" type="text" placeholder="Task title">
+                <input id="due_date" type="date">
+                <input id="estimated_hours" type="number" placeholder="Estimated hours">
+                <input id="importance" type="number" placeholder="Importance (1–10)">
+
+                <button id="add-task-btn" class="primary-btn">Add Task</button>
+            </div>
+
+            <!-- SORTING STRATEGY -->
+            <div class="card">
+                <h2>Select Sorting Strategy</h2>
+                <select id="strategy">
+                    <option value="smart">Smart Balance (Default)</option>
+                    <option value="urgency">Urgency First</option>
+                    <option value="importance">Importance First</option>
+                    <option value="effort">Low Effort First</option>
+                </select>
+            </div>
+
+            <!-- BULK JSON -->
+            <div class="card">
+                <h2>Bulk JSON Tasks</h2>
+                <textarea id="bulk-json" placeholder="Paste JSON list here"></textarea>
+                <button id="load-bulk-btn" class="secondary-btn">Load Bulk Tasks</button>
+            </div>
+
+            <button id="analyze-btn" class="analyze-btn">Analyze Tasks</button>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+            <h2>Results</h2>
+            <div id="results" class="results-box"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

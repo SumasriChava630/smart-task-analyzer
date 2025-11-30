@@ -1,0 +1,131 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 36px;
+    color: #222;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    gap: 25px;
+}
+
+/* Left Panel */
+.left-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Right Panel */
+.right-panel {
+    flex: 1.5;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+.primary-btn, .secondary-btn, .analyze-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+/* Buttons */
+.primary-btn { background: #0078ff; }
+.primary-btn:hover { background: #005fcc; }
+
+.secondary-btn { background: #28a745; }
+.secondary-btn:hover { background: #1f7e33; }
+
+.analyze-btn {
+    background: #ff7f28;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.analyze-btn:hover {
+    background: #d86b20;
+}
+
+/* Results */
+.task-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    border-left: 8px solid;
+}
+
+.task-card.high { border-left-color: #28a745; }
+.task-card.medium { border-left-color: #ffc107; }
+.task-card.low { border-left-color: #dc3545; }
+
+.score {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.explain {
+    color: #555;
+    font-size: 14px;
+}
+
+/* Toasts */
+.toast {
+    position: fixed;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    opacity: 0;
+    transition: 0.4s;
+    z-index: 999;
+}
+
+.toast.show {
+    bottom: 20px;
+    opacity: 1;
+}
